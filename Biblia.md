@@ -8,6 +8,9 @@ Biblia de link utiles que e encontrado y usado
 ***
 
 **Tutoriales Youtube**
+* [Youtube/SpeedTutor](https://www.youtube.com/c/SpeedTutor/videos)
+* [Youtube/samyam](https://www.youtube.com/c/samyam/videos)
+* [iHeartGameDev](https://www.youtube.com/c/iHeartGameDev/videos)
 * [Youtube/Brackeys](https://www.youtube.com/@Brackeys)
 * [Youtube/Dave](https://www.youtube.com/@davegamedevelopment)
 
