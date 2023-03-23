@@ -94,4 +94,5 @@ empece crando una vector3 nuevo rotatedDirection que usa la rotacion y la variab
         }
     }
 ```
-![gif](https://user-images.githubusercontent.com/75856980/227093227-cca6705a-23df-443b-ae25-3e64287f858b.gif)
+![gif](https://user-images.githubusercontent.com/75856980/227095116-19a40a58-2a02-4b14-a1b6-c9bd8e44a1b6.gif)
+
