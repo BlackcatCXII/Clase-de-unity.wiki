@@ -1,7 +1,7 @@
 ![Screenshot 2023-03-22 213927](https://user-images.githubusercontent.com/75856980/227072791-48bc566f-75a9-4742-a01b-71ff419504b5.jpg)
 
-Empece agruegando los objetos y despues empece con el script
-aqui cree el movimiento usando el s y w
+Empece agruegando los objetos y despues con el script.
+aqui cree el movimiento usando el Input.GetAxis
 ```ruby
 {
     public CharacterController controller;
@@ -22,7 +22,7 @@ aqui cree el movimiento usando el s y w
     }
 ```
 ![Screenshot 2023-03-22 222944](https://user-images.githubusercontent.com/75856980/227075826-b83e639d-6848-489e-8898-7addd3f10c8e.jpg)
-Aqui intente crear la rotacion
+Aqui intente crear la rotacion que no funciono como queria y rotaba el objeto noma
 
 ```ruby
     public float speed = 6f;
@@ -64,8 +64,9 @@ Aqui intente crear la rotacion
         }
     }
 ```
-despues me di cuenta que esto no servia y busque por una forma mas corto y que sirva 
-empece crando una vector3 nuevo rotatedDirection que usa la rotacion y la variable direccion que cree anteriormente para el movimiento despues cree un variable para rotar de forma horizontal con el mouse
+Despues me di cuenta que esto no servia y busque por una forma mas corto y que sirva.
+
+Empece crando una vector3 nuevo rotatedDirection que usa la rotacion y la variable direccion que cree anteriormente para el movimiento despues cree un variable para rotar de forma horizontal con el mouse
 ```ruby
 {
     public CharacterController controller;
