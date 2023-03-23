@@ -19,7 +19,8 @@
 
     }
 `
-![image](https://user-images.githubusercontent.com/75856980/227075623-a71b078e-008a-4e8e-9d9f-ef04c1176ce1.png)
+![Screenshot 2023-03-22 222944](https://user-images.githubusercontent.com/75856980/227075826-b83e639d-6848-489e-8898-7addd3f10c8e.jpg)
+
 `{
     public CharacterController controller;
 
