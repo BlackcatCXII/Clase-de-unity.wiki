@@ -62,3 +62,34 @@
             transform.eulerAngles += rotation;
         }
     }`
+despues me di cuenta que esto no servia y busque por una forma mas corto y que sirva 
+empece crando una vector3 nuevo rotatedDirection que usa la rotacion y la variable direccion que cree anteriormente para el movimiento despues cree un variable para rotar de forma horizontal con el mouse
+`{
+    public CharacterController controller;
+
+    public float speed = 6f;
+    public float sensitivity = 10f;
+
+    void Update()
+    {
+        //Movimiento W y S
+        float vertical = Input.GetAxis("Vertical");
+        Vector3 direction = new Vector3(0f, 0f, vertical).normalized;
+
+        if (direction.magnitude >= 0.1f)
+        {
+            Vector3 rotatedDirection = transform.rotation * direction;
+            controller.Move(rotatedDirection * speed * Time.deltaTime);
+        }
+        //Rotation
+        if (Input.GetMouseButton(0))
+        {
+           float rotateHorizontal = Input.GetAxis("Mouse X");
+           Vector3 rotation = new Vector3(0f, rotateHorizontal, 0f) * sensitivity;
+           transform.Rotate(rotation, Space.World);
+           
+        }
+    }
+    
+}`
+
