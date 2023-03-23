@@ -1,6 +1,6 @@
 ![Screenshot 2023-03-22 213927](https://user-images.githubusercontent.com/75856980/227072791-48bc566f-75a9-4742-a01b-71ff419504b5.jpg)
 
-public class ThirdPersonCtrl : MonoBehaviour
+`public class ThirdPersonCtrl : MonoBehaviour
 {
     public CharacterController controller;
 
@@ -18,3 +18,4 @@ public class ThirdPersonCtrl : MonoBehaviour
         }
 
     }
+`
