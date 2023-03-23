@@ -1,7 +1,7 @@
 Biblia de link utiles que e encontrado y usado
 
 **Information**
-* [Notion del profe]()
+* [Notion del profe](https://field-mine-ef5.notion.site/Taller-de-Animaci-n-Avanzado-I-5e982577636240b4a33c867a666da090)
 * [Unity Doc](https://docs.unity3d.com/ScriptReference/)
 * [ChatGBT](https://chat.openai.com/)
 
