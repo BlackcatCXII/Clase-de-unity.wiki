@@ -21,7 +21,6 @@ aqui cree el movimiento usando el s y w
     }
 ![Screenshot 2023-03-22 222944](https://user-images.githubusercontent.com/75856980/227075826-b83e639d-6848-489e-8898-7addd3f10c8e.jpg)
 Aqui intente crear la rotacion
-{
 
     public float speed = 6f;
     public float sensitivity = 8f;
@@ -89,6 +88,4 @@ empece crando una vector3 nuevo rotatedDirection que usa la rotacion y la variab
            
         }
     }
-    
-<video src='https://storage.googleapis.com/vento-assets/Zd1yMbNV0qNpEDRi0OLOOiBBHeu1%2F40050533-3f40-4b28-8905-e1ee037a8acd%2Fvideo.mp4' width=180/>
-
+<video src="https://storage.googleapis.com/vento-assets/Zd1yMbNV0qNpEDRi0OLOOiBBHeu1%2F40050533-3f40-4b28-8905-e1ee037a8acd%2Fvideo.mp4"></video>
