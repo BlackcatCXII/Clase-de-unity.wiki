@@ -23,3 +23,8 @@ Biblia de link utiles que e encontrado y usado
 **Programs**
 * [Unity](https://store.unity.com/download)
 * [Visual Studio Code](https://code.visualstudio.com)
+
+***
+**Discords**
+* [Brackeys](https://discord.gg/brackeys)
+* [Unity](https://discord.gg/unity)
