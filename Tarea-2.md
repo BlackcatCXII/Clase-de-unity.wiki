@@ -1,7 +1,4 @@
 ![Screenshot 2023-03-22 213927](https://user-images.githubusercontent.com/75856980/227072791-48bc566f-75a9-4742-a01b-71ff419504b5.jpg)
-`using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
 
 public class ThirdPersonCtrl : MonoBehaviour
 {
@@ -21,5 +18,3 @@ public class ThirdPersonCtrl : MonoBehaviour
         }
 
     }
-}
-`
