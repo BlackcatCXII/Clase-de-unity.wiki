@@ -17,7 +17,7 @@ Biblia de link utiles que e encontrado y usado
 ***
 **Assets**
 * [Unity store](https://assetstore.unity.com/top-assets/top-free)
-* [likn de pags en descripcion](https://www.youtube.com/watch?v=tvVRC7PnkBU)
+* [link de pags en descripcion](https://www.youtube.com/watch?v=tvVRC7PnkBU)
 ***
 
 **Programs**
