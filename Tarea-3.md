@@ -71,5 +71,6 @@ Debug.Log("Collided with " + collision.gameObject.name);
 ```
 quitando el is triger lo arreglo
 
-https://user-images.githubusercontent.com/75856980/229266382-a241a70e-e34c-4178-9942-d9224e4cfafe.mp4
+https://user-images.githubusercontent.com/75856980/229266541-6205db2b-03f6-4e07-8a60-4b4e04d18b52.mp4
+
 
