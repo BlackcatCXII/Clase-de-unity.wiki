@@ -2,7 +2,7 @@
 consegui un modelo de lechonk y un tocino mi plan es hacer que aumente su tamaño cada vez que haga colicion con el tocino.
 
 Una vez ya pensado lo que queria hacer agruegue los movimientos a y d y un salto al script de la Tarea 2
-"""ruby
+```ruby
 {
     //Movimiento W, A, S, D
     float horizontal = Input.GetAxis("Horizontal");
@@ -33,3 +33,4 @@ Una vez ya pensado lo que queria hacer agruegue los movimientos a y d y un salto
         transform.Rotate(rotation, Space.World);
     }
  }
+```
