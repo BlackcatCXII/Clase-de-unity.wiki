@@ -64,3 +64,7 @@ void OnCollisionEnter(Collision collision)
         transform.localScale += new Vector3(0.1f, 0.1f, 0.1f);
     }
 }
+
+esto no funciono entonces agruegue un 
+```
+Debug.Log("Collided with " + collision.gameObject.name);
