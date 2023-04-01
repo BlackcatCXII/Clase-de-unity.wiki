@@ -34,3 +34,6 @@ Una vez ya pensado lo que queria hacer agruegue los movimientos a y d y un salto
     }
  }
 ```
+en //Jump estoy haciendo que ejecute el codigo velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity); cuando se encruentre encima un superficie y con el espacio apretado
+el velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity); calcula la velocidad vertical necesaria utilicando la altura y la gravedad
+en //Apply gravity agruegue gravedad que se ultilisa en el codigo para el salto y en el controlador
