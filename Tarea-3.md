@@ -70,6 +70,7 @@ esto no funciono entonces agruegue un debug.log para ver si la collusion ocuria
 Debug.Log("Collided with " + collision.gameObject.name);
 ```
 quitando el is triger lo arreglo
+la rocka al lado del tocino es el mismo tamaño que lechonk
 
 https://user-images.githubusercontent.com/75856980/229266541-6205db2b-03f6-4e07-8a60-4b4e04d18b52.mp4
 
