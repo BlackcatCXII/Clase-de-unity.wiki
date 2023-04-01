@@ -1,8 +1,9 @@
 ![image](https://user-images.githubusercontent.com/75856980/229263647-dca2c68d-9f35-45a1-82cc-6f91e856d4ff.png)
 consegui un modelo de lechonk y un tocino mi plan es hacer que aumente su tamaño cada vez que haga colicion con el tocino.
 
-***
 **Mejora de movimiento**
+***
+
 Una vez ya pensado lo que queria hacer agruegue los movimientos a y d y un salto al script de la Tarea 2
 ```ruby
 {
@@ -40,8 +41,9 @@ en //Jump estoy haciendo que ejecute el codigo velocity.y = Mathf.Sqrt(jumpHeigh
 el velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity); calcula la velocidad vertical necesaria utilicando la altura y la gravedad
 en //Apply gravity agruegue gravedad que se ultilisa en el codigo para el salto y en el controlador
 
-***
 **La colision y cambio de tamaño**
+***
+
 Agrugue box collider al tocino y a lechonk
 empece especificando para que cuando choque con el tocino se ejecuta el codigo
 ```ruby
