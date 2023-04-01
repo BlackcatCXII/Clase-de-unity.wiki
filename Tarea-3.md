@@ -69,3 +69,7 @@ esto no funciono entonces agruegue un debug.log para ver si la collusion ocuria
 ```
 Debug.Log("Collided with " + collision.gameObject.name);
 ```
+quitando el is triger lo arreglo
+
+https://user-images.githubusercontent.com/75856980/229266382-a241a70e-e34c-4178-9942-d9224e4cfafe.mp4
+
