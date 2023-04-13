@@ -7,3 +7,4 @@ Wiki donde subire las tareas de la clase de unity
 [Tarea 1](https://github.com/BlackcatCXII/Clase-de-unity/wiki/Tarea-1)
 [Tarea 2](https://github.com/BlackcatCXII/Clase-de-unity/wiki/Tarea-2)
 [Tarea 3](https://github.com/BlackcatCXII/Clase-de-unity/wiki/Tarea-3)
+[Tarea 4](https://github.com/BlackcatCXII/Clase-de-unity/wiki/Tarea-4)
