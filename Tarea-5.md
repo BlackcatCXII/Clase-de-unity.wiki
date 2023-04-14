@@ -2,7 +2,7 @@
 lo primero que hice fue agruegar fantasmas en la escena de la tarea 4 le cambie unos opciones para hacer el fondo transparente
 a cada fantasma le agruegue un collider y un animator
 Luego tome el script del profe y lo modifique
-
+```ruby
 public class ScreenRaycast : MonoBehaviour
 {
     public GameObject laserPrefab;
@@ -28,3 +28,8 @@ public class ScreenRaycast : MonoBehaviour
         }
     }
 }
+```
+donde cree un variable pública llamada laserPrefab que se utilizará para generar un rayo láser cuando se destruya un objeto de juego.
+Dentro del bloque if (Physics.Raycast (ray, out hit)), agruegue dos líneas de código. La primera línea llama a Destroy (hit.collider.gameObject) para destruir el objeto del juego que fue golpeado por el rayo. La segunda línea usa Instantiate para crear una nueva instancia del objeto de juego laserPrefab en el punto donde el rayo golpeó el objeto de juego.
+![image](https://user-images.githubusercontent.com/75856980/231915429-4cef23bc-0d5c-4ae0-b087-b62ac29f5632.png)
+esto genero varios laseres o lines de luz donde se destruyo el fantasma pero no quitaba los lasers entonces agrege una variable de float pública llamada laserLifetime que me deja darle un tiempo en que este visible el laser
